@@ -15,7 +15,7 @@ I'm looking for software engineering roles in mobile, front-end/full-stack, or A
 A production app I built end to end as a solo developer: guided workouts, AI food scanning, calorie and macro tracking, and social challenges.
 
 - **AI food analysis** — photo and barcode scanning with Google Gemini, called through a Supabase Edge Function proxy (no API keys in the app), with a model fallback chain and AI cost tracking
-- **Backend** — Supabase Postgres (45 migrations, row-level security), ~22 Edge Functions, Apple / Google / email auth
+- **Backend** — Supabase Postgres (45 migrations, row-level security), 20+ Edge Functions, Apple / Google / email auth
 - **Social** — friends, squads, leaderboards, and an activity feed using Supabase realtime
 - **Payments** — RevenueCat subscriptions with paywall A/B testing and free trials
 - **Health & device** — Apple HealthKit, Android Health Connect, biometric login, and native home-screen widgets in Swift (iOS) and Kotlin (Android)
@@ -29,7 +29,9 @@ A production app I built end to end as a solo developer: guided workouts, AI foo
 
 **[Pop Pop](https://ladle.netlify.app)** — Real-time multiplayer quiz game. Players join by QR code; hosts can generate quizzes with Gemini. React + TypeScript client, Express + Socket.IO server with zod validation and rate limiting, Firebase, Stripe. ([source](https://github.com/Edward-0528/Laddle))
 
-**[Once a Liar](https://oncealiar.onrender.com)** — Real-time social-deduction party game for 3–12 players in the browser. TypeScript monorepo (React, Express, Socket.IO) with 56 Vitest test files.
+**[Once a Liar](https://oncealiar.onrender.com)** — Real-time social-deduction party game for 3–12 players in the browser. TypeScript monorepo (React, Express, Socket.IO) with 28 Vitest test files. ([source](https://github.com/Edward-0528/oncealiar))
+
+**[Momopet](https://momopet.netlify.app)** — Booking site for a cat grooming spa: service catalog, cart, date/time booking, and printable receipts. React 19, Vite, Tailwind v4, Zustand, React Hook Form + Zod, with route-level code splitting. ([source](https://github.com/Edward-0528/momopet))
 
 **[Cosmic Cuties](https://play.google.com/store/apps/details?id=com.cosmiccuties.cosmic_cuties)** — Match-3 puzzle game with 500 levels, live on Google Play. Flutter + Flame, Supabase leaderboards, RevenueCat, GitHub Actions CI and Codemagic builds.
 
