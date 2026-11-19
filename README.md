@@ -1,86 +1,60 @@
 # Hi, I'm Edward Granados
 
-Mobile and full-stack developer based in the US. I recently built and shipped Core+, 
-a full-stack AI-powered nutrition and fitness tracker, to both the Apple App Store and 
-Google Play Store entirely on my own while working full-time.
+Mobile and full-stack developer based in Irvine, CA. I build and ship real apps — my flagship, **Core+**, is a fitness and nutrition app I designed, built, and shipped solo to the App Store and Google Play while working full-time.
 
-I am actively looking to transition into a software engineering role focused on 
-front-end, mobile, or AI development.
+I'm looking for software engineering roles in mobile, front-end/full-stack, or AI-powered products.
+
+🌐 **Portfolio:** [edwardgranados.app](https://edwardgranados.app) · 💼 **LinkedIn:** [edward-granados](https://www.linkedin.com/in/edward-granados-459342195)
 
 ---
 
-## What I Built
+## Core+ — Fitness & Nutrition App (iOS + Android)
 
-**Core+** — AI Nutrition and Fitness Tracker (iOS and Android)
+[App Store](https://apps.apple.com/us/app/core-calorie-macro-tracker/id6752533436) · [Google Play](https://play.google.com/store/apps/details?id=com.anonymous.coreplus) · 5.0★ on the App Store · 80+ releases
 
-Core+ is a production mobile app I designed and shipped solo. Users can photograph 
-their food and get instant AI-generated macro breakdowns, track calories against 
-live HealthKit and Health Connect data, compete with friends on leaderboards, and 
-manage subscriptions through a built-in paywall.
+A production app I built end to end as a solo developer: guided workouts, AI food scanning, calorie and macro tracking, and social challenges.
 
-- Google Gemini 2.5 Flash for real-time camera-based food recognition
-- Apple HealthKit and Google Health Connect integration
-- Supabase backend with PostgreSQL, authentication, and row-level security
-- Google OAuth, Apple Sign-In, and biometric login (Face ID, Touch ID, Fingerprint)
-- RevenueCat subscription management with paywall and free trial flows
-- Social features including friends, leaderboards, squad challenges, and referrals
-- Push notifications using Notifee with native scheduling on both platforms
-- Localized into 5 languages: English, Spanish, Japanese, Korean, and Chinese
-- Shipped 80+ versions using EAS Build and EAS Submit CI/CD pipeline
+- **AI food analysis** — photo and barcode scanning with Google Gemini, called through a Supabase Edge Function proxy (no API keys in the app), with a model fallback chain and AI cost tracking
+- **Backend** — Supabase Postgres (45 migrations, row-level security), ~22 Edge Functions, Apple / Google / email auth
+- **Social** — friends, squads, leaderboards, and an activity feed using Supabase realtime
+- **Payments** — RevenueCat subscriptions with paywall A/B testing and free trials
+- **Health & device** — Apple HealthKit, Android Health Connect, biometric login, and native home-screen widgets in Swift (iOS) and Kotlin (Android)
+- **Shipping** — EAS Build/Submit and over-the-air updates; localized into 5 languages; ~90 automated test files
 
-App Store: [Link]
-Google Play: [Link]
+`React Native` `Expo` `JavaScript` `TypeScript` `Supabase` `PostgreSQL` `Gemini` `RevenueCat` `Swift` `Kotlin`
 
 ---
 
 ## Other Projects
 
-**BudgetApp** — Personal budget management app built with React and Tailwind CSS
+**[Pop Pop](https://ladle.netlify.app)** — Real-time multiplayer quiz game. Players join by QR code; hosts can generate quizzes with Gemini. React + TypeScript client, Express + Socket.IO server with zod validation and rate limiting, Firebase, Stripe. ([source](https://github.com/Edward-0528/Laddle))
 
-**WeatherApp** — React app with automatic location detection, hourly and weekly forecasts
+**[Once a Liar](https://oncealiar.onrender.com)** — Real-time social-deduction party game for 3–12 players in the browser. TypeScript monorepo (React, Express, Socket.IO) with 56 Vitest test files.
 
-**eShop** — E-commerce application built with JavaScript
+**[Cosmic Cuties](https://play.google.com/store/apps/details?id=com.cosmiccuties.cosmic_cuties)** — Match-3 puzzle game with 500 levels, live on Google Play. Flutter + Flame, Supabase leaderboards, RevenueCat, GitHub Actions CI and Codemagic builds.
 
-**TravelSim** — Travel simulation app built with TypeScript
-
-**Laddle** — TypeScript project
+**[Cross My Words](https://apps.apple.com/us/app/cross-my-words/id6766165878)** — Themed word-search puzzle game, live on the App Store. Flutter + Flame, Riverpod, Firebase (Auth, Firestore, Crashlytics, Remote Config).
 
 ---
 
 ## Tech Stack
 
-Languages: JavaScript, TypeScript
-
-Front-End: React, React Native, Expo, HTML, CSS, Tailwind CSS
-
-Back-End: Supabase, PostgreSQL, Node.js, REST APIs
-
-Mobile: iOS Development, Android Development, Apple HealthKit, Expo EAS
-
-AI: Google Gemini API, Generative AI, Prompt Engineering
-
-Tools: Git, GitHub, EAS Build, RevenueCat, i18n
+- **Languages:** JavaScript, TypeScript, Dart, Swift, Kotlin
+- **Mobile:** React Native, Expo / EAS, Flutter, Flame, HealthKit, Health Connect
+- **Front-End:** React, Vite, Tailwind CSS, TanStack Query, HTML, CSS
+- **Back-End:** Supabase, PostgreSQL, Firebase, Node.js, Express, Socket.IO
+- **AI:** Google Gemini API, prompt engineering
+- **Payments & Tools:** RevenueCat, Stripe, Git, GitHub Actions, Codemagic, Vitest
 
 ---
 
 ## Certifications
 
-Google AI Essentials Specialization — Google, March 2026
-
-Introduction to Generative AI Learning Path — Google Cloud, March 2026
-
-AI for App Building — Google, March 2026
-
-React Basics — Meta, July 2025
-
-Introduction to Android Mobile Application Development — Meta, July 2025
-
-Introduction to Front-End Development — Meta, July 2025
-
-Introduction to Back-End Development — Meta, July 2025
-
----
-
-## Connect
-
-LinkedIn: https://www.linkedin.com/in/edward-granados-459342195
+- Google AI Essentials Specialization — Google, 2026
+- Generative AI Leader Specialization — Google Cloud, 2026
+- Introduction to Generative AI Learning Path — Google Cloud, 2026
+- AI for App Building — Google, 2026
+- React Basics — Meta, 2025
+- Introduction to Front-End Development — Meta, 2025
+- Introduction to Back-End Development — Meta, 2025
+- Introduction to Android Mobile Application Development — Meta, 2025
