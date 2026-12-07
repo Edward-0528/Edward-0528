@@ -27,7 +27,7 @@ A production app I built end to end as a solo developer: guided workouts, AI foo
 
 ## Other Projects
 
-**[Pop Pop](https://ladle.netlify.app)** — Real-time multiplayer quiz game. Players join by QR code; hosts can generate quizzes with Gemini. React + TypeScript client, Express + Socket.IO server with zod validation and rate limiting, Firebase, Stripe. ([source](https://github.com/Edward-0528/Laddle))
+**[Pop Pop](https://ladle.netlify.app)** — Real-time multiplayer quiz game. Players join by QR code; hosts can generate quizzes with Gemini. React + TypeScript client, Express + Socket.IO server with zod validation and rate limiting, Firebase, Stripe. ([source](https://github.com/Edward-0528/pop-pop))
 
 **[Once a Liar](https://oncealiar.onrender.com)** — Real-time social-deduction party game for 3–12 players in the browser. TypeScript monorepo (React, Express, Socket.IO) with 28 Vitest test files. ([source](https://github.com/Edward-0528/oncealiar))
 
