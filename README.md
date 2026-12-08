@@ -4,7 +4,7 @@ Mobile and full-stack developer based in Irvine, CA. I build and ship real apps 
 
 I'm looking for software engineering roles in mobile, front-end/full-stack, or AI-powered products.
 
-🌐 **Portfolio:** [edwardgranados.app](https://edwardgranados.app) · 💼 **LinkedIn:** [edward-granados](https://www.linkedin.com/in/edward-granados-459342195)
+🌐 **Portfolio:** [edwardgranados.app](https://edwardgranados.app) · 💼 **LinkedIn:** [edward-granados](https://www.linkedin.com/in/edward-granados)
 
 ---
 
